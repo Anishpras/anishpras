@@ -1,52 +1,56 @@
-<img src="https://raw.githubusercontent.com/Anishpras/anishpras/main/giphy.gif" width="100%" height="350px" style="border-radius:10%" />
+<p align="center">
+  <a href="https://anishprashun.me">
+    <img src="./github-banner.png" alt="Anish Prashun — AI Engineer · Forward Deployed Engineer · Full-Stack" width="100%" />
+  </a>
+</p>
 
-# 👋 Hi, I'm Anish Prashun
+<p align="center">
+  <a href="https://anishprashun.me"><img src="https://img.shields.io/badge/Portfolio-anishprashun.me-0ea5e9?style=flat-square&labelColor=0f172a" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/anishpras118/"><img src="https://img.shields.io/badge/LinkedIn-anishpras118-0ea5e9?style=flat-square&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" /></a>
+  <a href="https://x.com/APrashun"><img src="https://img.shields.io/badge/X-@APrashun-0ea5e9?style=flat-square&logo=x&logoColor=white&labelColor=0f172a" alt="X" /></a>
+  <a href="mailto:anishprashun118@gmail.com"><img src="https://img.shields.io/badge/Email-anishprashun118%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" /></a>
+</p>
 
-I'm a Software Engineer, Full Stack Developer, and Team Lead from India with deep expertise in building AI-powered SaaS platforms and scalable web systems.
+<br />
 
-🛠️ Passionate about crafting full-stack solutions with **Next.js, TypeScript, Node.js, Nest.js, Firebase, Prisma, PostgreSQL, MongoDB**, and cloud ecosystems like **AWS & Azure**.
+**AI Engineer, Forward Deployed Engineer (FDE), and Full-Stack Systems Builder** taking ambiguous technical and customer problems from discovery to secure, low-latency production systems.
 
-🎯 My strengths lie in:
-- Building developer-first platforms (CI/CD, automation, modular services)
-- Mentoring dev teams and owning end-to-end architecture
-- Integrating AI into products to boost user value and engagement
-
-🌐 Portfolio → [anishprashun.me](https://anishprashun.me)  
-📫 Reach out → [anishprashun118@gmail.com](mailto:anishprashun118@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/anishpras118) | [GitHub](https://github.com/Anishpras)
-
----
-
-## 🧰 Tools & Technologies
-
-### 💻 Languages
-JavaScript (ES6+), TypeScript, tRPC, Python, Rust, Solidity, SQL, HTML5, CSS3/SASS, PostgreSQL, MongoDB
-
-### ⚙️ Frameworks & Libraries
-React.js, Next.js, Node.js, Nest.js, Hono, tRPC, Express.js, Firebase, Django, GraphQL, Redux, Jest, Cypress
-
-### ☁️ Cloud & DevOps
-AWS (EC2, S3, Lambda, RDS, SES), Azure, Docker, Jenkins, Redis, Elasticsearch, GitHub Actions
-
-### 🧠 Concepts
-Microservices, Serverless, CI/CD, Agile/Scrum, Test-Driven Development, WebSockets, Blockchain
+Over **7+ years** of hands-on engineering and technical leadership — currently **Head of Technology at [@assistableai](https://github.com/assistableai)** — architecting production LLM & real-time voice-agent platforms, developer tooling (SDKs, CLIs, MCP servers), and compliance-ready enterprise integrations.
 
 ---
 
-## 📈 GitHub Stats
+### Selected Production Impact
 
-<div>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=anishpras&show_icons=true&include_all_commits=true&theme=material-palenight" alt="Anish's github stats" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishpras&layout=compact&theme=material-palenight" />
-</div>
-
-<img src="https://raw.githubusercontent.com/Anishpras/anishpras/dfdde7e2165335854f7d9d0a2f733bf1b1b2b436/github-contribution-grid-snake-dark.svg"/>
+- **Omnichannel AI Agents & Cost Engineering ([@assistableai](https://github.com/assistableai))** — Scaled an AI-agent platform across **126.9K+ installs** and **40M+ AI conversations**; cut monthly operating costs by **>84%** (`~$50K/mo → <$8K/mo`), built provider-agnostic real-time voice orchestration (VAD, STT, LLM, TTS, tool calling, interruption handling, Telnyx/Twilio), and shipped an OpenAPI-driven developer platform (typed TS/Python SDKs, CLI, and MCP server).
+- **Enterprise AI Workflows & Compliance (August AI)** — Built multi-surface conversation-intelligence pipelines synced with Salesforce, HubSpot, and Zoho alongside HIPAA, SOC 2 Type I/II, and ISO-aligned consent, PHI handling, and audit controls.
+- **Full-Stack Leadership & Customer Deployments (Xamtac Consulting)** — Led and mentored **14 engineers** delivering a multi-tenant AI marketing ERP (**1,000+ DAU**, +25% client conversion, -70% workflow time), cutting deployment time by **40%** and production bugs by **60%**.
+- **Real-Time Voice AI at Scale (Attack Capital · YC W22)** — Scaled conversational voice agents (LiveKit, Twilio, Pipecat, Vocode) to **10,000+ daily calls** with **<0.3s** multilingual response latency across 67+ languages.
 
 ---
 
-## 📬 Connect With Me
+### Selected Open Source
 
-<a href="https://www.linkedin.com/in/anishpras118/"><img src="https://img.icons8.com/fluent/48/000000/linkedin-2.png"/></a>
-<a href="mailto:anishprashun118@gmail.com"><img src="https://img.icons8.com/clouds/48/000000/email.png"/></a>
+| Repository | Stack | What it does |
+| --- | --- | --- |
+| **[openapi-foundry](https://github.com/Anishpras/openapi-foundry)** | TypeScript | Generates typed TS & Python SDKs, a branded CLI, and MCP servers from a single OpenAPI spec. |
+| **[ambiguous-retry-recovery](https://github.com/Anishpras/ambiguous-retry-recovery)** | Python | Deterministic conformance suite for safe AI-agent retries after ambiguous tool timeouts. |
+| **[cloneguard](https://github.com/Anishpras/cloneguard)** | Python · MCP | Local release-exposure auditing, platform-aware hardening skill, and verifiable release receipts. |
+| **[linked-findings-inference](https://github.com/Anishpras/linked-findings-inference)** | Python | Exact privacy leakage budgets & attribute-inference toolkit (`release_audit`) for agent outputs. |
+| **[supernotch](https://github.com/Anishpras/supernotch)** | Rust · Tauri v2 | Fast native Dynamic Island for the macOS notch with 15 modules and a scriptable control API. |
+| **[rbac](https://github.com/Anishpras/rbac)** | TypeScript | Fast, flexible, production-ready role-based access control library for JS/TS applications. |
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=anishpras)
+---
+
+### Core Technical Stack
+
+| Domain | Technologies |
+| --- | --- |
+| **AI, Agents & Voice** | LLMs · AI Agents · RAG · Evals & Tracing · MCP · OpenAPI · LiveKit · Pipecat · Twilio · Telnyx · ElevenLabs |
+| **Full-Stack & Systems** | TypeScript · Python · Rust · Next.js · React · Node.js (Fastify, NestJS, Hono) · PostgreSQL · Prisma · Drizzle · tRPC · GraphQL |
+| **Cloud, Ops & Compliance** | AWS (EC2, ECS, Lambda, RDS, S3) · Docker · Kubernetes · Redis · Elasticsearch · GitHub Actions · OpenTelemetry · Sentry · HIPAA / SOC 2 |
+
+---
+
+<p align="center">
+  <sub>Gold Medalist (B.Tech CSE) · Smart India Hackathon Winner · Building reliable AI systems from 0→1</sub>
+</p>
